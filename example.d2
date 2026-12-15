@@ -1,0 +1,9 @@
+box: {
+  style.fill: "#cfe8ff"
+  a <-> b: {target-arrowhead.shape: circle; source-arrowhead.shape: diamond}
+  a <-> c: {target-arrowhead.shape: box; source-arrowhead: {shape: triangle; style.filled: false}}
+  b <-> d: {target-arrowhead.shape: cf-many; source-arrowhead.shape: cf-one}
+  c <-> d: {target-arrowhead.shape: diamond; style.stroke-width: 4; source-arrowhead.shape: circle}
+  d <-> e: {target-arrowhead: {shape: triangle; style.filled: false}; source-arrowhead.shape: box; style.stroke-dash: 3}
+  a <-> e: {target-arrowhead.shape: cf-one; source-arrowhead.shape: cf-many}
+}
